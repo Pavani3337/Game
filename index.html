@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Game Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎮 Mini Game Hub</h1>
+
+    <!-- GAME MENU -->
+    <div id="menu">
+        <button onclick="showGame('rps')">Rock Paper Scissors</button>
+        <button onclick="showGame('guess')">Guess Number</button>
+    </div>
+
+    <!-- ROCK PAPER SCISSORS -->
+    <div id="rpsGame" class="gameBox" style="display:none">
+
+        <h2>Rock Paper Scissors</h2>
+
+        <button onclick="playRPS('Rock')">Rock</button>
+        <button onclick="playRPS('Paper')">Paper</button>
+        <button onclick="playRPS('Scissors')">Scissors</button>
+
+        <h3 id="rpsResult"></h3>
+        <h4 id="rpsScore">You: 0 | Computer: 0</h4>
+
+    </div>
+
+    <!-- GUESS NUMBER -->
+    <div id="guessGame" class="gameBox" style="display:none">
+
+        <h2>Guess the Number (1-10)</h2>
+
+        <input id="guessInput" type="number" placeholder="Enter number">
+        <button onclick="checkGuess()">Check</button>
+
+        <h3 id="guessResult"></h3>
+
+        <button onclick="resetNumber()">New Number</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
